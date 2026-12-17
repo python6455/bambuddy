@@ -52,17 +52,17 @@ repos:
       - id: check-merge-conflict
       - id: debug-statements
       - id: detect-private-key
-
   # Check for import shadowing (custom)
   - repo: local
     hooks:
       - id: check-import-shadowing
         name: Check for dangerous import shadowing
-        entry: python -m pytest backend/tests/unit/test_code_quality.py::TestImportShadowing -v --tb=short
+        entry: .venv/bin/python -m pytest backend/tests/unit/test_code_quality.py::TestImportShadowing -v --tb=short
         language: system
         pass_filenames: false
         types: [python]
         files: ^backend/app/
+
       - id: frontend-typecheck
         name: TypeScript type check
         entry: bash -c 'cd frontend && npm run typecheck'

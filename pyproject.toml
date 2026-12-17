@@ -97,4 +97,5 @@ markers = [
 dev = [
     "cryptography>=46.0.7",
     "pyjwt>=2.15.1",
+    "ruff>=0.17.8",
 ]
