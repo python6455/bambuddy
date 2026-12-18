@@ -2,6 +2,9 @@ from backend.app.services.printers.base import PrinterClient
 
 
 class KlipperCLient(PrinterClient):
+    def __init__(self) -> None:
+        pass
+
     async def upload_file(self, file_path, remote_path: str | None = None) -> str:
         return await super().upload_file(file_path, remote_path)
 
