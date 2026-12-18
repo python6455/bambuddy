@@ -79,6 +79,9 @@ typeCheckingMode = "standard"
 pythonVersion = "3.11"
 # The baseline was made for Linux; the host OS would otherwise change results.
 pythonPlatform = "Linux"
+# executionEnvironments = [
+#     { root = "backend" }
+# ]
 
 [tool.pytest.ini_options]
 testpaths = ["backend/tests"]

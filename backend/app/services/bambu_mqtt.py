@@ -1753,7 +1753,7 @@ class BambuMQTTClient:
         # the drying cycle just finished (auto- or manually-triggered).
         # Receives the AMS id of the unit that finished drying.
         self.on_drying_complete = on_drying_complete
-        # #2863: fired on the same edge with what was seen of the cycle, so the
+        # #2863: fired on thed same edge with what was seen of the cycle, so the
         # spools in that AMS can be stamped as dried.
         self.on_drying_cycle_end = on_drying_cycle_end
         # #1485 follow-up: fired the first time we see RUNNING state in a

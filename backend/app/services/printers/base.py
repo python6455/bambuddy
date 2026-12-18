@@ -56,5 +56,5 @@ class PrinterClient(ABC):
         self,
         file_path,  # Path:
         remote_path: str | None = None,
-    ) -> str:
+    ) -> None:
         pass
